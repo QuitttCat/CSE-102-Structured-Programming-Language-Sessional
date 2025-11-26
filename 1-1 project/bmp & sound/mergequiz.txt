@@ -1,0 +1,27 @@
+ easy$1  +  2  *  3  +  4  /  2  =  ?$9$11$15$None$1$
+ easy$1  -  2  +  3  -  4  +  5  +      -  20  =  ? $-10$10$11$None$1$
+ easy$1  +  2  +  3  +  ........ +  n  =  210 , n  =  ?$210$20$21$None$2$
+ easy$C Programming was invented in :$1969$1972$1980$1995$2$
+ easy$Who invented C Programming?$Steve Jobs$Dennis Retchie$Bill Gates$Elon Mask$2$
+ easy$C programming is a ------ level language.$High$Low$Middle$None$3$
+ easy$For which paper Einstein got Nobel Prize?$Theory of relativity$E = m * c^2 equation$photoelectric effect$None$3$
+ easy$Who first proved that the earth was round?$Archimedes$Aristotle$Newton$Euclid$2$
+ easy$'mho'is the unit of?$specific resistance$resistance$capacitance$inductance$1$
+ medium$Sum of angle in a octagon = ?$5 * 180$6 * 180$1060$None$2$
+ medium$Vector i + j + k has a length of = ...... unit ?$root over 2$square of 3$3$None$4$
+ medium$x + y = 4  , x - z = 5 ,  x - y + z =0 , y = ?$3$- 3$1$- 2$3$
+ medium$Which one is a good conductor?$human body$glass$ebonite$shellac$1$
+ medium$Which one has greater energy?$yellow light$green light$violate light$red light$3$
+ medium$In which temperature Farenheit & Celcius scale equal?$40$-10$-40$100$3
+ medium$The official name of C Programming is :$ANCI C$ANSI C$C$BCPL$2$
+ medium$Main function is denoted by :$int main{}$void main[]$int main$void main()$4$
+ medium$Which is correct?$#include<studio.h>$#include<stdio.h>$#include.stdio$#include("stdio.h")$2$
+ hard$Area bounded by y = pow(x , 2)  curve & x axis for x = (2,5) is = ?$98$8$32.6$None$3$
+ hard$What is the order of matrix A (5,3) B (3,2) = ?$3 , 3$5 , 2$operation invalid$none$2$
+ hard$Which formula is correct form of Eular's formula?$f=e-v+2$v=e+2-f$both A , B$f-e-v=2$3$
+ hard$Who invented telegraph?$Samuel Morse$Galileo Galilei$Satyen Bose$Guglielmo Marconi$1$
+ hard$Which law of Newton defines inertia?$1st law of motion$2nd law of motion$3rd law of motion$None$1$
+ hard$What is the unit of luminous intensity?$candela$quanta$photon$ampere$1$
+ hard$What is used for single line commenting in C?$\$//$/*$none$2$
+ hard$Which is correct?$scanf("%d",&n)$scanf("%d,&n'')$scanf("%d",n)$scanf("&d",%n)$1$
+ hard$Which statement will print backslash correctly?$printf("/");$printf("//");$printf("  '/'  ");$none$2$
